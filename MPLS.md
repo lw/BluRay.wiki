@@ -1,5 +1,3 @@
-# MPLS
-
 ## MPLS_File
 
 <table width="100%">
@@ -24,15 +22,12 @@
 <tr><td><pre>  160 </pre></td><td> <i>reserved</i> </td></tr>
 <tr><td><pre>  - </pre></td><td> <b><i>MPLS_AppInfo</i></b> </td></tr>
 
-<tr><td colspan="2"> &nbsp; </td></tr>
 <tr><td colspan="2"><i> Starting at byte PlayListStartAddress<i></td></tr>
 <tr><td><pre>  - </pre></td><td> <b><i>MPLS_PlayList</i></b> </td></tr>
 
-<tr><td colspan="2"> &nbsp; </td></tr>
 <tr><td colspan="2"><i> Starting at byte PlayListMarkStartAddress<i></td></tr>
 <tr><td><pre>  - </pre></td><td> <b><i>MPLS_PlayListMark</i></b> </td></tr>
 
-<tr><td colspan="2"> &nbsp; </td></tr>
 <tr><td colspan="2"><i> Starting at byte ExtensionDataStartAddress<i></td></tr>
 <tr><td><pre>  - </pre></td><td> <b><i>MPLS_ExtensionData</i></b> </td></tr>
 </tbody>

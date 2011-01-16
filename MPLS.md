@@ -220,6 +220,7 @@
 </table>
 
 Meaning of StreamType:
+
 * Type 1: a stream of the clip used by the PlayItem recorded in disc,
 * Type 2: a stream of the clip used by a SubPath recorded in disc,
 * Type 3: a stream of the clip used by the PlayItem stored in local storage,
@@ -259,12 +260,13 @@ Meaning of StreamType:
 </table>
 
 Meaning of StreamCodingType:
+
 * Value 0x02: MPEG-2 video stream,
 * Value 0x1B: MPEG-4 AVC video stream,
 * Value 0xEA: SMTPE VC-1 video stream,
 * Value 0x80: LPCM audio stream <i>(primary audio)</i>,
 * Value 0x81: Dolby Digital audio stream <i>(primary audio)</i>,
-* Value 0x82: DTS audio stream. <i>(primary audio)</i>,
+* Value 0x82: DTS audio stream <i>(primary audio)</i>,
 * Value 0x83: Dolby Digital TrueHD audio stream <i>(primary audio)</i>,
 * Value 0x84: Dolby Digital Plus audio stream <i>(primary audio)</i>,
 * Value 0x85: DTS-HD High Resolution Audio audio stream <i>(primary audio)</i>,
@@ -276,6 +278,7 @@ Meaning of StreamCodingType:
 * Value 0x92: Text Subtitle stream.
 
 Meaning of VideoFormat:
+
 * Value 0x01: 480i,
 * Value 0x02: 576i,
 * Value 0x03: 480p,
@@ -285,6 +288,7 @@ Meaning of VideoFormat:
 * Value 0x07: 576p.
 
 Meaning of FrameRate:
+
 * Value 0x01: 24000/1001 FPS,
 * Value 0x02: 24 FPS,
 * Value 0x03: 25 FPS,
@@ -293,15 +297,16 @@ Meaning of FrameRate:
 * Value 0x07: 60000/1001 FPS.
 
 Meaning of AudioFormat:
+
 * Value 0x01: mono,
 * Value 0x03: stereo,
 * Value 0x06: multichannel,
 * Value 0x0C: stereo and multichannel.
 
 Meaning of SampleRate:
+
 * Value 0x01: 48 KHz,
 * Value 0x04: 96 KHz,
 * Value 0x05: 192 KHz,
 * Value 0x0C: 48 & 192 KHz,
 * Value 0x0E: 48 & 96 KHz.
-

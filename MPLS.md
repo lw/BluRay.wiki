@@ -1,6 +1,6 @@
 # Movie PlayList File
 
-## Binary Format
+## Binary format
 
 <table width="100%">
 
@@ -35,3 +35,4 @@
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[ExtensionData]]</i></b> </td></tr>
 </tbody>
 </table>
+

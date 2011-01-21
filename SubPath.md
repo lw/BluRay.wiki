@@ -1,5 +1,9 @@
 # SubPath
 
+## Used in...
+
+This object is used in [[PlayList]].
+
 ## Binary format
 
 <table width="100%">

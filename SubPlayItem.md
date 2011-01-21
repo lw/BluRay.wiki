@@ -1,5 +1,9 @@
 # SubPlayItem
 
+## Used in...
+
+This object is used in [[SubPath]].
+
 ## Binary format
 
 <table width="100%">
@@ -30,9 +34,9 @@
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfMultiClipEntries </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..NumberOfMultiClipEntries: </td></tr>
-<tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b><i>ClipInformationFileName</i></b> </td></tr>
-<tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b><i>ClipCodecIdentifier</i></b> </td></tr>
-<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b><i>RefToSTCID</i></b> </td></tr>
+<tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipInformationFileName </td></tr>
+<tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipCodecIdentifier </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RefToSTCID </td></tr>
 </tbody>
 </table>
 

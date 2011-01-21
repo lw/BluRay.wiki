@@ -1,5 +1,9 @@
 # STNTable
 
+## Used in...
+
+This object is used in [[PlayItem]].
+
 ## Binary format
 
 STN stands for STream Number.

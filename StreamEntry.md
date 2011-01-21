@@ -1,5 +1,9 @@
 # StreamEntry
 
+## Used in...
+
+This object is used in [[STNTable]].
+
 ## Binary format
 
 <table width="100%">

@@ -52,11 +52,11 @@ This object is used in [[PlayList]].
 
 ### ClipInformationFileName, ClipCodecIdentifier and RefToSTCID
 
-The first two fields containt an ASCII-compatible string of, respectively, 5 and 4 characters. The first one should contain only values '0'..'9' and the second should contain the value "M2TS". They identify a [Clip Information File](CLPI). The third field identify a [[System Time Clock sequence]](STC-sequence) inside that file.
+The first two fields containt an ASCII-compatible string of, respectively, 5 and 4 characters. The first one should contain only values '0'..'9' and the second should contain the value "M2TS". They identify a [Clip Information File](CLPI). The third field identify a [System Time Clock sequence](STC-sequence) inside that file.
 
 ### INTime and OUTTime
 
-Represents the time, respective to the start of the previous defined [[System Time Clock sequence]](STC-sequence), at which the playing of the above defined clip should start and end.
+Represents the time, respective to the start of the previous defined [System Time Clock sequence](STC-sequence), at which the playing of the above defined clip should start and end.
 
 The times are expressed in 45 KHz, so you'll need to divide by 45000 to get the time in seconds.
 

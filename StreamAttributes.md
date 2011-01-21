@@ -36,55 +36,67 @@ This object is used in [[STNTable]].
 </tbody>
 </table>
 
-Meaning of StreamCodingType:
+## Description of fields
 
-* Value 0x02: MPEG-2 video stream,
-* Value 0x1B: MPEG-4 AVC video stream,
-* Value 0xEA: SMTPE VC-1 video stream,
-* Value 0x80: LPCM audio stream <i>(primary audio)</i>,
-* Value 0x81: Dolby Digital audio stream <i>(primary audio)</i>,
-* Value 0x82: DTS audio stream <i>(primary audio)</i>,
-* Value 0x83: Dolby Digital TrueHD audio stream <i>(primary audio)</i>,
-* Value 0x84: Dolby Digital Plus audio stream <i>(primary audio)</i>,
-* Value 0x85: DTS-HD High Resolution Audio audio stream <i>(primary audio)</i>,
-* Value 0x86: DTS-HD Master Audio audio stream <i>(primary audio)</i>,
-* Value 0xA1: Dolby Digital Plus audio stream <i>(secondary audio)</i>,
-* Value 0xA2: DTS-HD audio stream <i>(secondary audio)</i>,
-* Value 0x90: Presentation Graphics stream,
-* Value 0x91: Interactive Graphics stream,
-* Value 0x92: Text Subtitle stream.
+### StreamCodingType
 
-Meaning of VideoFormat:
+It can have the following values:
 
-* Value 0x01: 480i,
-* Value 0x02: 576i,
-* Value 0x03: 480p,
-* Value 0x04: 1080i,
-* Value 0x05: 720p,
-* Value 0x06: 1080p,
-* Value 0x07: 576p.
+ *	<b>0x02</b>: MPEG-2 video stream,
+ *	<b>0x1B</b>: MPEG-4 AVC video stream,
+ *	<b>0xEA</b>: SMTPE VC-1 video stream,
+ *	<b>0x80</b>: LPCM audio stream <i>(primary audio)</i>,
+ *	<b>0x81</b>: Dolby Digital audio stream <i>(primary audio)</i>,
+ *	<b>0x82</b>: DTS audio stream <i>(primary audio)</i>,
+ *	<b>0x83</b>: Dolby Digital TrueHD audio stream <i>(primary audio)</i>,
+ *	<b>0x84</b>: Dolby Digital Plus audio stream <i>(primary audio)</i>,
+ *	<b>0x85</b>: DTS-HD High Resolution Audio audio stream <i>(primary audio)</i>,
+ *	<b>0x86</b>: DTS-HD Master Audio audio stream <i>(primary audio)</i>,
+ *	<b>0xA1</b>: Dolby Digital Plus audio stream <i>(secondary audio)</i>,
+ *	<b>0xA2</b>: DTS-HD audio stream <i>(secondary audio)</i>,
+ *	<b>0x90</b>: Presentation Graphics stream,
+ *	<b>0x91</b>: Interactive Graphics stream,
+ *	<b>0x92</b>: Text Subtitle stream.
 
-Meaning of FrameRate:
+### VideoFormat
 
-* Value 0x01: 24000/1001 FPS,
-* Value 0x02: 24 FPS,
-* Value 0x03: 25 FPS,
-* Value 0x04: 30000/1001 FPS,
-* Value 0x06: 50 FPS,
-* Value 0x07: 60000/1001 FPS.
+It can have the following values:
 
-Meaning of AudioFormat:
+ *	<b>0x01</b>: 480i,
+ *	<b>0x02</b>: 576i,
+ *	<b>0x03</b>: 480p,
+ *	<b>0x04</b>: 1080i,
+ *	<b>0x05</b>: 720p,
+ *	<b>0x06</b>: 1080p,
+ *	<b>0x07</b>: 576p.
 
-* Value 0x01: mono,
-* Value 0x03: stereo,
-* Value 0x06: multichannel,
-* Value 0x0C: stereo and multichannel.
+### FrameRate
 
-Meaning of SampleRate:
+It can have the following values:
 
-* Value 0x01: 48 KHz,
-* Value 0x04: 96 KHz,
-* Value 0x05: 192 KHz,
-* Value 0x0C: 48 & 192 KHz,
-* Value 0x0E: 48 & 96 KHz.
+ *	<b>0x01</b>: 24000/1001 FPS,
+ *	<b>0x02</b>: 24 FPS,
+ *	<b>0x03</b>: 25 FPS,
+ *	<b>0x04</b>: 30000/1001 FPS,
+ *	<b>0x06</b>: 50 FPS,
+ *	<b>0x07</b>: 60000/1001 FPS.
+
+### AudioFormat
+
+It can have the following values:
+
+ *	<b>0x01</b>: mono,
+ *	<b>0x03</b>: stereo,
+ *	<b>0x06</b>: multichannel,
+ *	<b>0x0C</b>: stereo and multichannel.
+
+### SampleRate
+
+It can have the following values:
+
+ *	<b>0x01</b>: 48 KHz,
+ *	<b>0x04</b>: 96 KHz,
+ *	<b>0x05</b>: 192 KHz,
+ *	<b>0x0C</b>: 48 & 192 KHz,
+ *	<b>0x0E</b>: 48 & 96 KHz.
 

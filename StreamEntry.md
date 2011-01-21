@@ -21,25 +21,41 @@ This object is used in [[STNTable]].
 <tbody>
 <tr><td> 8 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> StreamType </td></tr>
-<tr><td> </td><td>if StreamType == 1: </td></tr>
+<tr><td> </td><td>if StreamType == 0x01: </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
-<tr><td> </td><td>if StreamType == 2: </td></tr>
+<tr><td> </td><td>if StreamType == 0x02: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubPathID </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubClipID </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
-<tr><td> </td><td>if StreamType == 3: </td></tr>
+<tr><td> </td><td>if StreamType == 0x03: </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
-<tr><td> </td><td>if StreamType == 4: </td></tr>
+<tr><td> </td><td>if StreamType == 0x04: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubPathID </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubClipID </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
 </tbody>
 </table>
 
-Meaning of StreamType:
+## Description of fields
 
-* Type 1: a stream of the clip used by the PlayItem recorded in disc,
-* Type 2: a stream of the clip used by a SubPath recorded in disc,
-* Type 3: a stream of the clip used by the PlayItem stored in local storage,
-* Type 4: a stream of the clip used by a SubPath stored in local storage.
+### StreamType
+
+It can have the following values:
+
+ *	<b>0x01</b>: a stream of the clip used by the PlayItem recorded in disc,
+ *	<b>0x02</b>: a stream of the clip used by a SubPath recorded in disc,
+ *	<b>0x03</b>: a stream of the clip used by the PlayItem stored in local storage,
+ *	<b>0x04</b>: a stream of the clip used by a SubPath stored in local storage.
+
+### RefToSubPathID
+
+Contains the index of a [[SubPath]] inside the [[PlayList]] to which this stream belongs to.
+
+### RefToSubClipID
+
+Contains the index of a [[SubPlayItem]] (?) inside the [[SubPath]] referenced above.
+
+### RefToStreamPID
+
+Contains the PID of this stream inside the [[M2TS]] corresponding to the clip referenced by the PlayItem which this stream belongs to or referenced by the [[SubPlayItem]] specified above.
 

@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in [[MPLS]].
+This object is used in the [Movie PlayList File](MPLS).
 
 ## Binary format
 

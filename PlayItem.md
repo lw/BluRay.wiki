@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in [[PlayList]].
+This object is used by [PlayList](PlayList), in the [Movie PlayList File](MPLS).
 
 ## Binary format
 
@@ -28,7 +28,7 @@ This object is used in [[PlayList]].
 <tr><td> 8 </td><td> RefToSTCID </td></tr>
 <tr><td> 32 </td><td> INTime </td></tr>
 <tr><td> 32 </td><td> OUTTime </td></tr>
-<tr><td> - </td><td> <b><i>[[UOMaskTable]]</i></b> </td></tr>
+<tr><td> - </td><td> <b><i>[UOMaskTable](UOMaskTable)</i></b> </td></tr>
 <tr><td> 1 </td><td> PlayItemRandomAccessFlag </td></tr>
 <tr><td> 7 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> StillMode </td></tr>
@@ -44,7 +44,7 @@ This object is used in [[PlayList]].
 <tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipInformationFileName </td></tr>
 <tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipCodecIdentifier </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RefToSTCID </td></tr>
-<tr><td> - </td><td> <b><i>[[STNTable]]</i></b> </td></tr>
+<tr><td> - </td><td> <b><i>[STNTable](STNTable)</i></b> </td></tr>
 </tbody>
 </table>
 
@@ -58,5 +58,5 @@ The first two fields containt an ASCII-compatible string of, respectively, 5 and
 
 Represents the time, respective to the start of the previous defined [System Time Clock sequence](STC-sequence), at which the playing of the above defined clip should start and end.
 
-The times are expressed in 45 KHz, so you'll need to divide by 45000 to get the time in seconds.
+Times are expressed in 45 KHz, so you'll need to divide by 45000 to get them in seconds.
 

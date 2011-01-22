@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in [[SubPath]].
+This object is used by [SubPath](SubPath), in the [Movie PlayList File](MPLS).
 
 ## Binary format
 

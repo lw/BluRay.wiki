@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in [[STNTable]].
+This object is used by [STNTable](STNTable), in the [Movie PlayList File](MPLS).
 
 ## Binary format
 

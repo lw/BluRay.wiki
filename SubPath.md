@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in [[PlayList]].
+This object is used by [PlayList](PlayList), in the [Movie PlayList File](MPLS).
 
 ## Binary format
 
@@ -26,7 +26,7 @@ This object is used in [[PlayList]].
 <tr><td> 1 </td><td> isRepeatSubPath </td></tr>
 <tr><td> 8 </td><td> NumberOfSubPlayItems </td></tr>
 <tr><td> </td><td>for 1..NumberOfSubPlayItems: </td></tr>
-<tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[SubPlayItem]]</i></b> </td></tr>
+<tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[SubPlayItem](SubPlayItem)</i></b> </td></tr>
 </tbody>
 </table>
 

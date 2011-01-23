@@ -26,3 +26,5 @@ Another inbteresting (but almost useless for BD-ROM) is the DTS-HD White paper (
 
 Finally but most important: [[libbluray|http://www.videolan.org/developers/libbluray.html]]! This is a free implementation of the BD-ROM specification. It's very complete and it's [[git repository|http://git.videolan.org/?p=libbluray.git]] can be used to get informations about the parsing of files and streams, and even some BD-J-fu.
 
+&nbsp;
+

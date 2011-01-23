@@ -61,3 +61,5 @@ This object is used in [[AppInfoPlayList|AppInfoPlayList]] and [[PlayItem|PlayIt
 
 Every field represents an action of the user. If a field contains a value of 1, the corresponding action is prohibited to the user.
 
+&nbsp;
+

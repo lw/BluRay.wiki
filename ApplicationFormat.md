@@ -28,3 +28,5 @@ This directory contains [[Clip Information File|CLPI]]s, each names "xxxxx.CLPI"
 
 This directory contains [[MPEG-2 Transport Stream|M2TS]]s, each named "xxxxx.M2TS" (where "xxxxx" is a 5-digit number). Each stream corresponds to a Clip Information File contained in the CLIPINF directory. This is the only base directory that isn't duplicated in the BACKUP directory, since it's the one with the largest content, organized in such way that a corruption doesn't affect the playing of the whole BD-ROM.
 
+&nbsp;
+

@@ -112,3 +112,5 @@ It can have the following values:
  *	<b>0x06</b>: GB2312,
  *	<b>0x07</b>: BIG5.
 
+&nbsp;
+

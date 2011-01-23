@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used by [PlayList](PlayList), in the [Movie PlayList File](MPLS).
+This object is used by [[PlayList|PlayList]], in the [[Movie PlayList File|MPLS]].
 
 ## Binary format
 
@@ -28,7 +28,7 @@ This object is used by [PlayList](PlayList), in the [Movie PlayList File](MPLS).
 <tr><td> 8 </td><td> RefToSTCID </td></tr>
 <tr><td> 32 </td><td> INTime </td></tr>
 <tr><td> 32 </td><td> OUTTime </td></tr>
-<tr><td> - </td><td> <b><i>[UOMaskTable](UOMaskTable)</i></b> </td></tr>
+<tr><td> - </td><td> <b><i>[[UOMaskTable|UOMaskTable]]</i></b> </td></tr>
 <tr><td> 1 </td><td> PlayItemRandomAccessFlag </td></tr>
 <tr><td> 7 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> StillMode </td></tr>
@@ -44,7 +44,7 @@ This object is used by [PlayList](PlayList), in the [Movie PlayList File](MPLS).
 <tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipInformationFileName </td></tr>
 <tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipCodecIdentifier </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RefToSTCID </td></tr>
-<tr><td> - </td><td> <b><i>[STNTable](STNTable)</i></b> </td></tr>
+<tr><td> - </td><td> <b><i>[[STNTable|STNTable]]</i></b> </td></tr>
 </tbody>
 </table>
 
@@ -52,11 +52,11 @@ This object is used by [PlayList](PlayList), in the [Movie PlayList File](MPLS).
 
 ### ClipInformationFileName, ClipCodecIdentifier and RefToSTCID
 
-The first two fields containt an ASCII-compatible string of, respectively, 5 and 4 characters. The first one should contain only values '0'..'9' and the second should contain the value "M2TS". They identify a [Clip Information File](CLPI). The third field identify a [System Time Clock sequence](STC-sequence) inside that file.
+The first two fields containt an ASCII-compatible string of, respectively, 5 and 4 characters. The first one should contain only values '0'..'9' and the second should contain the value "M2TS". They identify a [[Clip Information File|CLPI]]. The third field identify a [[System Time Clock sequence|STC-sequence]] inside that file.
 
 ### INTime and OUTTime
 
-Represents the time, respective to the start of the previous defined [System Time Clock sequence](STC-sequence), at which the playing of the above defined clip should start and end.
+Represents the time, respective to the start of the previous defined [[System Time Clock sequence|STC-sequence]], at which the playing of the above defined clip should start and end.
 
 Times are expressed in 45 KHz, so you'll need to divide by 45000 to get them in seconds.
 

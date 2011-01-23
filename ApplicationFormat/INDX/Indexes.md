@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in the [Index Table File](INDX).
+This object is used in the [[Index Table File|INDX]].
 
 ## Binary format
 

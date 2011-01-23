@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used in [AppInfoPlayList](AppInfoPlayList) and [PlayItem](PlayItem).
+This object is used in [[AppInfoPlayList|AppInfoPlayList]] and [[PlayItem|PlayItem]].
 
 ## Binary format
 

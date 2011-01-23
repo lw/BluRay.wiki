@@ -2,7 +2,7 @@
 
 ## Used in...
 
-This object is used by [STNTable](STNTable), in the [Movie PlayList File](MPLS).
+This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]].
 
 ## Binary format
 
@@ -49,13 +49,13 @@ It can have the following values:
 
 ### RefToSubPathID
 
-Contains the index of a [SubPath](SubPath) inside the [PlayList](PlayList) to which this stream belongs to.
+Contains the index of a [[SubPath|SubPath]] inside the [[PlayList|PlayList]] to which this stream belongs to.
 
 ### RefToSubClipID
 
-Contains the index of a [SubPlayItem](SubPlayItem) (?) inside the [SubPath](SubPath) referenced above.
+Contains the index of a [[SubPlayItem|SubPlayItem]] (?) inside the [[SubPath|SubPath]] referenced above.
 
 ### RefToStreamPID
 
-Contains the PID of this stream inside the [MPEG-2 Transport Stream](M2TS) corresponding to the clip referenced by the PlayItem which this stream belongs to or referenced by the [SubPlayItem](SubPlayItem) specified above.
+Contains the PID of this stream inside the [[MPEG-2 Transport Stream|M2TS]] corresponding to the clip referenced by the PlayItem which this stream belongs to or referenced by the [[SubPlayItem|SubPlayItem]] specified above.
 

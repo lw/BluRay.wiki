@@ -1,4 +1,4 @@
-# General file structure of BD-ROM
+# Application Format for BD-ROM
 
 The tree-like file structure inside a BD-ROM is organized in two main directories, placed directly in the root of the filesystem: <b>BDMV</b> and <b>CERTIFICATE</b>.
 

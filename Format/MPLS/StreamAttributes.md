@@ -100,3 +100,15 @@ It can have the following values:
  *	<b>0x0C</b>: 48 & 192 KHz,
  *	<b>0x0E</b>: 48 & 96 KHz.
 
+### CharCode
+
+It can have the following values:
+
+ *	<b>0x01</b>: UTF-8,
+ *	<b>0x02</b>: UTF-16BE,
+ *	<b>0x03</b>: Shift-JIS,
+ *	<b>0x04</b>: KSC 5601-1987 including KSC 5653 <i>(also called EUC KR)</i>,
+ *	<b>0x05</b>: GB18030-2000,
+ *	<b>0x06</b>: GB2312,
+ *	<b>0x07</b>: BIG5.
+

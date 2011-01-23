@@ -35,7 +35,7 @@ This object is used in the [[Movie PlayList File|MPLS]] and in the [[Clip Inform
 </tbody>
 </table>
 
-* = until the end of the object is reached, that is (Length - DataBlockStartAddress) * 8 bits.
+\* = until the end of the object is reached, that is (Length - DataBlockStartAddress) * 8 bits.
 
 &nbsp;
 

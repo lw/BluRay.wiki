@@ -32,11 +32,11 @@ This object is used by [[PlayList|PlayList]], in the [[Movie PlayList File|MPLS]
 <tr><td> 1 </td><td> PlayItemRandomAccessFlag </td></tr>
 <tr><td> 7 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> StillMode </td></tr>
-<tr><td> </td><td>if StillMode == 0x01: </td></tr>
+<tr><td> </td><td> if StillMode == 0x01: </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;StillTime </td></tr>
-<tr><td> </td><td>else: </td></tr>
+<tr><td> </td><td> else: </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
-<tr><td> </td><td>if IsMultiAngle: </td></tr>
+<tr><td> </td><td> if IsMultiAngle: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfAngles </td></tr>
 <tr><td> 6 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsDifferentAudios </td></tr>
 <tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsSeamlessAngleChange </td></tr>

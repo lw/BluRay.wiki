@@ -13,5 +13,6 @@ The [[Application Format|ApplicationFormat]].
 The [[MovieObject File|MOBJ]]:
 
  *	[[MovieObjects|MovieObjects]]
+	 *	[[NavigationCommand|NavigationCommand]]
  *	[[ExtensionData|ExtensionData]]
 

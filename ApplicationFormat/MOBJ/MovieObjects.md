@@ -29,7 +29,7 @@ This object is used in the [[MovieObject File|MOBJ]].
 <tr><td> 13 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfNavigationCommands </td></tr>
 <tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..NumberOfNavigationCommands: </td></tr>
-<tr><td> 96 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[NavigationCommand|NavigationCommand]] </td></tr>
+<tr><td> 96 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[NavigationCommand|NavigationCommand]]</i></b> </td></tr>
 </tbody>
 </table>
 

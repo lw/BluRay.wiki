@@ -22,9 +22,9 @@ This object is used in the [[Movie PlayList File|MPLS]].
 <tr><td> 32 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> PlaybackType </td></tr>
-<tr><td> </td><td>if PlaybackType == 2 || PlaybackType == 3: </td></tr>
+<tr><td> </td><td> if PlaybackType == 2 || PlaybackType == 3: </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;PlaybackCount </td></tr>
-<tr><td> </td><td>else:
+<tr><td> </td><td> else:
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> 64 </td><td> <b><i>[[UOMaskTable|UOMaskTable]]</i></b> </td></tr>
 <tr><td> 1 </td><td> RandomAccessFlag </td></tr>

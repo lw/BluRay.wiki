@@ -25,7 +25,7 @@ This object is used by [[PlayList|PlayList]], in the [[Movie PlayList File|MPLS]
 <tr><td> 15 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 1 </td><td> isRepeatSubPath </td></tr>
 <tr><td> 8 </td><td> NumberOfSubPlayItems </td></tr>
-<tr><td> </td><td>for 1..NumberOfSubPlayItems: </td></tr>
+<tr><td> </td><td> for 1..NumberOfSubPlayItems: </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[SubPlayItem|SubPlayItem]]</i></b> </td></tr>
 </tbody>
 </table>

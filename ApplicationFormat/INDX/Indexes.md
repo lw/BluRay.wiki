@@ -31,7 +31,7 @@ This object is used in the [[Index Table File|INDX]].
 <tr><td> 14 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 48 </td><td> TopMenu.BDJObject or TopMenu.HDMVObject </td></tr>
 <tr><td> 16 </td><td> NumberOfTitles </td></tr>
-<tr><td> </td><td>for 1..NumberOfTitles: </td></tr>
+<tr><td> </td><td> for 1..NumberOfTitles: </td></tr>
 <tr><td> 2 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Title[i].ObjectType </td></tr>
 <tr><td> 2 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Title[i].AccessType </td></tr>
 <tr><td> 28 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>

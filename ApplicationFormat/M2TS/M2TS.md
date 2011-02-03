@@ -24,7 +24,34 @@ The Transport Packet extra header is ___ (?).
 
 The Transport Packet is a standard MPEG-2 Transport Packet, with the following binary format:
 
-___ (?)
+<table width="100%">
+
+<col width="100px" />
+<col />
+
+<thead>
+<tr>
+<td><b> Size </b></td>
+<td><b> Description </b></td>
+</tr>
+</thead>
+
+<tbody>
+<tr><td> 8 </td><td> SyncByte <i>(const value of 0x47)</i> </td></tr>
+<tr><td> 1 </td><td> TransportErrorIndicator <i>(also called TEI)</i> </td></tr>
+<tr><td> 1 </td><td> PayloadUnitStartIndicator <i>(also called PUSI)</i> </td></tr>
+<tr><td> 1 </td><td> TransportPriority </td></tr>
+<tr><td> 13 </td><td> PacketID <i>(also called PID)</i> </td></tr>
+<tr><td> 2 </td><td> ScramblingControl </td></tr>
+<tr><td> 1 </td><td> AdaptationFieldExist </td></tr>
+<tr><td> 1 </td><td> PayloadDataExist </td></tr>
+<tr><td> 4 </td><td> ContinuityCounter </td></tr>
+<tr><td> </td><td> if AdaptationFieldExist == 1: </td></tr>
+<tr><td> - </td><td> <b><i>AdaptationField</i></b> </td></tr>
+<tr><td> </td><td> if PayloadDataExist == 1: </td></tr>
+<tr><td> - </td><td> <b><i>PayloadData</i></b> </td></tr>
+</tbody>
+</table>
 
 &nbsp;
 

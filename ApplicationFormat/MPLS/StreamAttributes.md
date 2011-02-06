@@ -27,12 +27,12 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tr><td> </td><td> if StreamCodingType in {0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86, 0xA1, 0xA2}: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;AudioFormat </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SampleRate </td></tr>
-<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Language </td></tr>
+<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x90, 0x91}: </td></tr>
-<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Language </td></tr>
+<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x92}: </td></tr>
-<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;CharCode </td></tr>
-<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Language </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;CharacterCode </td></tr>
+<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
 </tbody>
 </table>
 
@@ -62,24 +62,24 @@ It can have the following values:
 
 It can have the following values:
 
- *	<b>0x01</b>: 480i,
- *	<b>0x02</b>: 576i,
- *	<b>0x03</b>: 480p,
- *	<b>0x04</b>: 1080i,
- *	<b>0x05</b>: 720p,
- *	<b>0x06</b>: 1080p,
- *	<b>0x07</b>: 576p.
+ *	<b>1</b>: 480i,
+ *	<b>2</b>: 576i,
+ *	<b>3</b>: 480p,
+ *	<b>4</b>: 1080i,
+ *	<b>5</b>: 720p,
+ *	<b>6</b>: 1080p,
+ *	<b>7</b>: 576p.
 
 ### FrameRate
 
 It can have the following values:
 
- *	<b>0x01</b>: 24000/1001 FPS,
- *	<b>0x02</b>: 24 FPS,
- *	<b>0x03</b>: 25 FPS,
- *	<b>0x04</b>: 30000/1001 FPS,
- *	<b>0x06</b>: 50 FPS,
- *	<b>0x07</b>: 60000/1001 FPS.
+ *	<b>1</b>: 24000/1001 FPS,
+ *	<b>2</b>: 24 FPS,
+ *	<b>3</b>: 25 FPS,
+ *	<b>4</b>: 30000/1001 FPS,
+ *	<b>6</b>: 50 FPS,
+ *	<b>7</b>: 60000/1001 FPS.
 
 ### AudioFormat
 
@@ -100,7 +100,7 @@ It can have the following values:
  *	<b>0x0C</b>: 48 & 192 KHz,
  *	<b>0x0E</b>: 48 & 96 KHz.
 
-### CharCode
+### CharacterCode
 
 It can have the following values:
 

@@ -31,11 +31,11 @@ This object is used in the [[Movie PlayList File|MPLS]] and in the [[Clip Inform
 <tr><td> 32 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ExtDataLength </td></tr>
 
 <tr><td colspan="2"><i> Starting at byte DataBlockStartAddress <i></td></tr>
-<tr><td> * </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfExtDataEntries </td></tr>
+<tr><td> * </td><td> &nbsp;&nbsp;&nbsp;&nbsp;ExtDataEntries </td></tr>
 </tbody>
 </table>
 
-\* = until the end of the object is reached, that is (Length - DataBlockStartAddress) * 8 bits.
+\* = until the end of the object is reached, that is (Position + Length - DataBlockStartAddress) * 8 bits.
 
 &nbsp;
 

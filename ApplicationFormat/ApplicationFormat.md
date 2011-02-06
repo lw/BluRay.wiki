@@ -1,10 +1,10 @@
 # Application Format for BD-ROM
 
-The tree-like file structure inside a BD-ROM is organized in two main directories, placed directly in the root of the filesystem: <b>BDMV</b> and <b>CERTIFICATE</b>.
+The file structure inside a BD-ROM is organized in two main directories, placed directly in the root of the filesystem: <b>BDMV</b> and <b>CERTIFICATE</b>.
 
 ## BDMV
 
-The BDMV directory contains everything related to the multimedial aspects of the disc. It has a base structure, which can be extended when optional features are in use (like BD-J and stereoscopy). This base structure is replicated inside the <b>BACKUP</b> directory, which resides in this directory too.
+The BDMV directory contains everything related to the multimedia aspects of the disc. It has a base structure, which can be extended when optional features are in use (like BD-J and stereoscopy). This base structure is replicated inside the <b>BACKUP</b> directory, which resides in this directory too.
 
 The base structure is formed by two files (<b>index.bdmv</b> and <b>MovieObject.bdmv</b>) and three directories (<b>PLAYLIST</b>, <b>CLIPINF</b> and <b>STREAM</b>).
 
@@ -22,7 +22,7 @@ This directory contains [[Movie PlayList File|MPLS]]s, each named "xxxxx.MPLS" (
 
 ### CLIPINF
 
-This directory contains [[Clip Information File|CLPI]]s, each names "xxxxx.CLPI" (where "xxxxx" is a 5-digit number). A clip information file contains informations about streams included in an associated MPEG-2 Transport Stream (named with the same number but with the "M2TS" extension) inside the STREAM directory.
+This directory contains [[Clip Information File|CLPI]]s, each named "xxxxx.CLPI" (where "xxxxx" is a 5-digit number). A clip information file contains informations about streams included in an associated MPEG-2 Transport Stream (named with the same number but with the "M2TS" extension) inside the STREAM directory.
 
 ### STREAM
 

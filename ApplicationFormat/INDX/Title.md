@@ -25,11 +25,11 @@ This object is used by [[Indexes|Indexes]], in the [[Index Table File|INDX]].
 <tr><td> 2 </td><td> PlaybackType </td></tr>
 <tr><td> 14 </td><td> <i>reserved</i> </td></tr>
 <tr><td> </td><td> if ObjectType == 1: </td></tr>
-<tr><td> 16 </td><td> RefToMovieObjectID </td></tr>
-<tr><td> 32 </td><td> <i>reserved</i> </td></tr>
+<tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToMovieObjectID </td></tr>
+<tr><td> 32 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> </td><td> else: </td></tr>
-<tr><td> 8 * 5 </td><td> RefToBDJObjectID </td></tr>
-<tr><td> 8 </td><td> <i>reserved</i> </td></tr>
+<tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToBDJObjectID </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 </tbody>
 </table>
 

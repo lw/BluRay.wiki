@@ -39,7 +39,7 @@
 <tr><td> - </td><td> <b><i>[[ClipMark|ClipMark]]</i></b> </td></tr>
 
 <tr><td colspan="2"><i> Starting at byte ExtensionDataStartAddress <i></td></tr>
-<tr><td> </td><td> if ExtensionDataAddress != 0: </td></tr>
+<tr><td> </td><td> if ExtensionDataStartAddress != 0: </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[ExtensionData|ExtensionData]]</i></b> </td></tr>
 </tbody>
 </table>

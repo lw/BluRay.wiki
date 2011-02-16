@@ -22,7 +22,7 @@ This object is used in the [[Clip Information File|CLPI]].
 <tr><td> 32 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> NumberOfATCSequences </td></tr>
-<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..NumberOfATCSequences: </td></tr>
+<tr><td> </td><td> for 1..NumberOfATCSequences: </td></tr>
 <tr><td> 32 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SPNATCStart </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfSTCSequences </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;OffsetSTCID </td></tr>

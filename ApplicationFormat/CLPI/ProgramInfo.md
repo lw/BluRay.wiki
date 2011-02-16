@@ -22,7 +22,7 @@ This object is used in the [[Clip Information File|CLPI]].
 <tr><td> 32 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> NumberOfPrograms </td></tr>
-<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..NumberOfPrograms: </td></tr>
+<tr><td> </td><td> for 1..NumberOfPrograms: </td></tr>
 <tr><td> 32 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SPNProgramSequenceStart </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;ProgramMapPID </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfStreamsInPS </td></tr>

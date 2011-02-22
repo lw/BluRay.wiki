@@ -26,7 +26,6 @@ This object is used in the [[Index Table File|INDX]].
 <tr><td> 5 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 4 </td><td> VideoFormat </td></tr>
 <tr><td> 4 </td><td> FrameRate </td></tr>
-<tr><td> 16 </td><td> <i>reserved</i> </td></tr>
 <tr><td> 8 * 32 </td><td> UserData <i>(also called ContentProviderData)</i> </td></tr>
 </tbody>
 </table>

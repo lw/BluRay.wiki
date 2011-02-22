@@ -25,8 +25,8 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86, 0xA1, 0xA2}: </td></tr>
-<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;AudioFormat </td></tr>
-<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SampleRate </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;AudioFormat </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SampleRate </td></tr>
 <tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x90, 0x91}: </td></tr>
 <tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>

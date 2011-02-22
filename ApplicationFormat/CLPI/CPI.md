@@ -61,9 +61,11 @@ EPMap stands for Entry Point Map.
 This section starts right after CPIType (that is Position + 2, if Length != 0).
 
 It provides PTS - SPN (Presentation Time Stamp - Source Packet Number) pairs for the associated stream, that are guaranteed to fullfil these properties:
+
  *	for video, it's the start of a sequence header + I frame or SPS + I / IDR frame,
  *	for audio, it's the start of a PES packet;
  *	for PG/IG, it's the start of a PGS/IGS segment with complete display set.
+
 So, those are points where it's possible to start decoding.
 
 Both PTS and SPN of an Entry Point are defined by a coarse value and a fine value.

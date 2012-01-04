@@ -4,7 +4,7 @@ Listed here are the public sources of information used to produce this specifica
 
 ## Patents
 
-Many patents and patents applications report some techincal details about the BD-ROM specification.
+Many patents and patents applications report some technical details about the BD-ROM specification.
 
 The most recent and complete one is the United States Patent Application Publication No. US 2010/0008647 A1 (which can be found [[here|http://www.freepatentsonline.com/y2010/0008647.html]]).
 
@@ -16,7 +16,7 @@ Some white papers contain a (mostly) non-technical description of processes of B
 
 The most important one is the White paper Blu-ray Disc Format 2.B Audio Visual Application Format Specifications (which can be found [[here|http://www.blu-raydisc.com/assets/Downloadablefile/BD-ROM_Audio_Visual_Application_Format_Specifications-18780.pdf]])
 
-Another inbteresting (but almost useless for BD-ROM) is the DTS-HD White paper (which can be found [[here|http://www.dts.com/~/media/B962F033C9254AD4B62ECFC6293C9E86.ashx]]).
+Another interesting (but almost useless for BD-ROM) is the DTS-HD White paper (which can be found [[here|http://www.dts.com/~/media/B962F033C9254AD4B62ECFC6293C9E86.ashx]]).
 
 ## HDcookbook
 

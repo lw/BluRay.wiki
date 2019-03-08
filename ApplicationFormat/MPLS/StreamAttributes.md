@@ -45,6 +45,7 @@ It can have the following values:
  *	<b>0x02</b>: MPEG-2 video stream,
  *	<b>0x1B</b>: MPEG-4 AVC video stream,
  *	<b>0xEA</b>: SMTPE VC-1 video stream,
+ *      <b>0x24</b>: HEVC video stream,
  *	<b>0x80</b>: LPCM audio stream <i>(primary audio)</i>,
  *	<b>0x81</b>: Dolby Digital audio stream <i>(primary audio)</i>,
  *	<b>0x82</b>: DTS audio stream <i>(primary audio)</i>,
@@ -68,7 +69,8 @@ It can have the following values:
  *	<b>4</b>: 1080i,
  *	<b>5</b>: 720p,
  *	<b>6</b>: 1080p,
- *	<b>7</b>: 576p.
+ *	<b>7</b>: 576p,
+ *      <b>8</b>: 2160p.
 
 ### FrameRate
 

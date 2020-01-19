@@ -30,7 +30,8 @@ This object is used in the [[Movie PlayList File|MPLS]].
 <tr><td> 1 </td><td> RandomAccessFlag </td></tr>
 <tr><td> 1 </td><td> AudioMixFlag </td></tr>
 <tr><td> 1 </td><td> LosslessBypassFlag </td></tr>
-<tr><td> 13 </td><td> <i>reserved</i> </td></tr>
+<tr><td> 1 </td><td> MVCBaseViewRFlag </td></tr>
+<tr><td> 12 </td><td> <i>reserved</i> </td></tr>
 </tbody>
 </table>
 

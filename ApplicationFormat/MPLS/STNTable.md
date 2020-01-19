@@ -30,7 +30,8 @@ STN stands for STream Number.
 <tr><td> 8 </td><td> NumberOfSecondaryAudioStreamEntries </td></tr>
 <tr><td> 8 </td><td> NumberOfSecondaryVideoStreamEntries </td></tr>
 <tr><td> 8 </td><td> NumberOfSecondaryPGStreamEntries </td></tr>
-<tr><td> 40 </td><td> <i>reserved</i> </td></tr>
+<tr><td> 8 </td><td> NumberOfDVtreamEntries </td></tr>
+<tr><td> 32 </td><td> <i>reserved</i> </td></tr>
 <tr><td> </td><td> for 1..NumberOfPrimaryVideoStreamEntries: </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamEntry|StreamEntry]]</i></b> </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamAttributes|StreamAttributes]]</i></b> </td></tr>
@@ -50,6 +51,9 @@ STN stands for STream Number.
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamEntry|StreamEntry]]</i></b> </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamAttributes|StreamAttributes]]</i></b> </td></tr>
 <tr><td> </td><td> for 1..NumberOfSecondaryVideoStreamEntries: </td></tr>
+<tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamEntry|StreamEntry]]</i></b> </td></tr>
+<tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamAttributes|StreamAttributes]]</i></b> </td></tr>
+<tr><td> </td><td> for 1..NumberOfDVStreamEntries: </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamEntry|StreamEntry]]</i></b> </td></tr>
 <tr><td> - </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<b><i>[[StreamAttributes|StreamAttributes]]</i></b> </td></tr>
 </tbody>

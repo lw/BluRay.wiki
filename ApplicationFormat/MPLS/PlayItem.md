@@ -38,7 +38,8 @@ This object is used by [[PlayList|PlayList]], in the [[Movie PlayList File|MPLS]
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> </td><td> if IsMultiAngle: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfAngles </td></tr>
-<tr><td> 6 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsDifferentAudios </td></tr>
+<tr><td> 6 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+<tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsDifferentAudios </td></tr>
 <tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsSeamlessAngleChange </td></tr>
 <tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..NumberOfAngles: </td></tr>
 <tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipInformationFileName </td></tr>

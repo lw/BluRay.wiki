@@ -28,7 +28,7 @@ This object is used in the [[Clip Information File|CLPI]].
 <tr><td> 32 </td><td> TSRecordingRate </td></tr>
 <tr><td> 32 </td><td> NumberOfSourcePackets </td></tr>
 <tr><td> 1024 </td><td> <i>reserved</i> </td></tr>
-<tr><td> - </td><td> <b><i>[[TSTypeInfoBlock|TSTypeInfoBlock]]</i></b> </tr>
+<tr><td> 256 </td><td> <b><i>[[TSTypeInfoBlock|TSTypeInfoBlock]]</i></b> </tr>
 <tr><td> </td><td> if IsCC5 == 1: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FollowingClipStreamType </td></tr>

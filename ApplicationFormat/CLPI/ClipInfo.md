@@ -34,7 +34,7 @@ This object is used in the [[Clip Information File|CLPI]].
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FollowingClipStreamType </td></tr>
 <tr><td> 32 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FollowingClipInformationFileName </td></tr>
-<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>Following(?)</i>ClipCodecIdentifier </td></tr>
+<tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FollowingClipCodecIdentifier </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 </tbody>
 </table>

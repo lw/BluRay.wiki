@@ -33,3 +33,20 @@ This object is used by [[PlayList|PlayList]], in the [[Movie PlayList File|MPLS]
 
 &nbsp;
 
+## Description of fields
+
+### SubPathType 
+
+It can have the following values:
+
+ *	<b>0x02</b>: Primary audio presentation path of the Browsable slideshow,
+ *	<b>0x03</b>: Interactive Graphics presentation menu,
+ *	<b>0x04</b>: Text subtitle presentation path, 
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,
+ *	<b>0x04</b>: ,

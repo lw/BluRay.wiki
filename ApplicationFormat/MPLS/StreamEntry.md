@@ -43,9 +43,9 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 It can have the following values:
 
  *	<b>0x01</b>: a stream of the clip used by the PlayItem,
- *	<b>0x02</b>: a stream of the clip used by a SubPath (SubPath_type set to 2,3,4,5,6,8 or 9),
- *	<b>0x03</b>: a stream of the clip used by a SubPath (SubPath_type set to 7),
- *	<b>0x04</b>: a stream of the clip used by a SubPath (SubPath_type set to 10).
+ *	<b>0x02</b>: a stream of the clip used by a SubPath (SubPathType set to 2,3,4,5,6,8 or 9),
+ *	<b>0x03</b>: a stream of the clip used by a SubPath (SubPathType set to 7),
+ *	<b>0x04</b>: a stream of the clip used by a SubPath (SubPathType set to 10).
 
 ### RefToSubPathID
 

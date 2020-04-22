@@ -21,7 +21,7 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tbody>
 <tr><td> 8 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> StreamCodingType </td></tr>
-<tr><td> </td><td> if StreamCodingType in {0x02, 0x1B, 0xEA}: </td></tr>
+<tr><td> </td><td> if StreamCodingType in {0x02, 0x1B, 0x24, 0xEA}: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86, 0xA1, 0xA2}: </td></tr>
@@ -45,7 +45,7 @@ It can have the following values:
  *	<b>0x02</b>: MPEG-2 video stream,
  *	<b>0x1B</b>: MPEG-4 AVC video stream,
  *	<b>0xEA</b>: SMTPE VC-1 video stream,
- *	<b>0x24</b>: HEVC video stream,
+ *	<b>0x24</b>: HEVC video stream or DV stream,
  *	<b>0x80</b>: LPCM audio stream <i>(primary audio)</i>,
  *	<b>0x81</b>: Dolby Digital audio stream <i>(primary audio)</i>,
  *	<b>0x82</b>: DTS audio stream <i>(primary audio)</i>,

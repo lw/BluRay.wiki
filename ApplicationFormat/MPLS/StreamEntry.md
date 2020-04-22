@@ -31,6 +31,7 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubPathID </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
 <tr><td> </td><td> if StreamType == 0x04: </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubPathID </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
 </tbody>
 </table>

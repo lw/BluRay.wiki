@@ -21,10 +21,17 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tbody>
 <tr><td> 8 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> StreamCodingType </td></tr>
-<tr><td> </td><td> if StreamCodingType in {0x02, 0x1B, 0x24, 0xEA}: </td></tr>
+<tr><td> </td><td> if StreamCodingType in {0x01, 0x02, 0x1B, 0xEA}: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
-<tr><td> </td><td> if StreamCodingType in {0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86, 0xA1, 0xA2}: </td></tr>
+<tr><td> </td><td> if StreamCodingType == 0x24: </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Dynamic Range Type </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Color Space </td></tr>
+<tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;CR Flag</td></tr>
+<tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;HDR10+ Flag </td></tr>
+<tr><td> </td><td> if StreamCodingType in {0x03, 0x04, 0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86, 0xA1, 0xA2}: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;AudioFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SampleRate </td></tr>
 <tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
@@ -42,10 +49,14 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 
 It can have the following values:
 
+ *	<b>0x01</b>: MPEG-1 video stream,
  *	<b>0x02</b>: MPEG-2 video stream,
  *	<b>0x1B</b>: MPEG-4 AVC video stream,
+ *	<b>0x20</b>: MPEG-4 MVC video stream,
  *	<b>0xEA</b>: SMTPE VC-1 video stream,
- *	<b>0x24</b>: HEVC video stream or DV stream,
+ *	<b>0x24</b>: HEVC video stream (including DV stream),
+ *	<b>0x03</b>: MPEG-1 audio stream,
+ *	<b>0x04</b>: MPEG-2 audio stream,
  *	<b>0x80</b>: LPCM audio stream <i>(primary audio)</i>,
  *	<b>0x81</b>: Dolby Digital audio stream <i>(primary audio)</i>,
  *	<b>0x82</b>: DTS audio stream <i>(primary audio)</i>,
@@ -82,6 +93,22 @@ It can have the following values:
  *	<b>4</b>: 30000/1001 FPS,
  *	<b>6</b>: 50 FPS,
  *	<b>7</b>: 60000/1001 FPS.
+
+### DynamicRangeType
+
+It can have the following values:
+
+ *	<b>0</b>: SDR,
+ *	<b>1</b>: HDR10,
+ *	<b>2</b>: Dolby Vision.
+
+### ColorSpace
+
+It can have the following values:
+
+ *	<b>0</b>: Reserved,
+ *	<b>1</b>: ITU-R Recommendation BT.709,
+ *	<b>2</b>: ITU-R Recommendation BT.2020.
 
 ### AudioFormat
 

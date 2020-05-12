@@ -47,4 +47,4 @@ It can have the following values:
  *	<b>0x07</b>: In-mux and Synchronous type of PIP presentation path,
  *	<b>0x08</b>: Stereoscopic video,
  *	<b>0x09</b>: Stereoscopic IG Menu,
- *	<b>0x0A</b>: Dolby Vision,
+ *	<b>0x0A</b>: Dolby Vision Enhancement Layer.

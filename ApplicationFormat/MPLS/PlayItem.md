@@ -41,7 +41,7 @@ This object is used by [[PlayList|PlayList]], in the [[Movie PlayList File|MPLS]
 <tr><td> 6 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsDifferentAudios </td></tr>
 <tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;IsSeamlessAngleChange </td></tr>
-<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..NumberOfAngles: </td></tr>
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..(NumberOfAngles-1): </td></tr>
 <tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipInformationFileName </td></tr>
 <tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ClipCodecIdentifier </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RefToSTCID </td></tr>
@@ -60,6 +60,10 @@ The first two fields containt an ASCII-compatible string of, respectively, 5 and
 Represents the time, respective to the start of the previous defined [[System Time Clock sequence|STC-sequence]], at which the playing of the above defined clip should start and end.
 
 Times are expressed in 45 KHz, so you'll need to divide by 45000 to get them in seconds.
+
+### NumberOfAngles
+
+Represents the total number of angles, given that a set of ClipInformationFileName, ClipCodecIdentifier and RefToSTCID have already been read if IsMultiAngle is true then the following loop over angles needs to only loop over *the remaining* angles, hence the `(NumberOfAngles - 1)` in the loop.
 
 &nbsp;
 

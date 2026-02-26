@@ -21,7 +21,7 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tbody>
 <tr><td> 8 </td><td> Length </td></tr>
 <tr><td> 8 </td><td> StreamCodingType </td></tr>
-<tr><td> </td><td> if StreamCodingType in {0x01, 0x02, 0x1B, 0xEA}: </td></tr>
+<tr><td> </td><td> if StreamCodingType in {0x01, 0x02, 0x1B, 0x20, 0xEA}: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
 <tr><td> </td><td> if StreamCodingType == 0x24: </td></tr>

@@ -24,6 +24,7 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tr><td> </td><td> if StreamCodingType in {0x01, 0x02, 0x1B, 0x20, 0xEA}: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
+<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> </td><td> if StreamCodingType == 0x24: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
@@ -31,15 +32,53 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;ColorSpace </td></tr>
 <tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;CRFlag</td></tr>
 <tr><td> 1 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;HDRPlusFlag </td></tr>
-<tr><td> </td><td> if StreamCodingType in {0x03, 0x04, 0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86, 0xA1, 0xA2}: </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+<tr><td> </td><td> if StreamCodingType in {0x03, 0x04, 0x80, 0x81, 0x82, 0x83, 0x84, 0x85, 0x86}: </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;AudioFormat </td></tr>
 <tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SampleRate </td></tr>
 <tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x90, 0x91}: </td></tr>
 <tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
 <tr><td> </td><td> if StreamCodingType in {0x92}: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;CharacterCode </td></tr>
 <tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
+<tr><td> </td><td> if StreamCodingType in {0xA1, 0xA2}: </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;AudioFormat </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;SampleRate </td></tr>
+<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;LanguageCode </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfPrimaryAudioRefs </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..(NumberOfPrimaryAudioRefs-1): </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PrimaryAudioRef </td></tr>
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;if NumberOfPrimaryAudioRefs%2 != 0:&nbsp;&nbsp;// IS ODD NUMBERED </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+
+<tr><td> </td><td> if Stream in {"SecondaryVideoStreamEntry"} && StreamCodingType in {0x01, 0x02, 0x1B, 0x20, 0xEA}: </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;VideoFormat </td></tr>
+<tr><td> 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;FrameRate </td></tr>
+<tr><td> 8 * 3 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfSecondaryAudioRefs </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..(NumberOfSecondaryAudioRefs-1): </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SecondaryAudioRef </td></tr>
+
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;if NumberOfSecondaryAudioRefs%2 != 0:&nbsp;&nbsp;// IS ODD NUMBERED </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;NumberOfPIPPGRefs </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;for 1..(NumberOfPIPPGRefs-1): </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NumberOfPIPPGRef </td></tr>
+
+<tr><td> </td><td> &nbsp;&nbsp;&nbsp;&nbsp;if NumberOfPIPPGRefs%2 != 0:&nbsp;&nbsp;// IS ODD NUMBERED </td></tr>
+<tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>reserved</i> </td></tr>
+
+
+
 </tbody>
 </table>
 

@@ -23,13 +23,16 @@ This object is used by [[STNTable|STNTable]], in the [[Movie PlayList File|MPLS]
 <tr><td> 8 </td><td> StreamType </td></tr>
 <tr><td> </td><td> if StreamType == 0x01: </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
+<tr><td> 8 * 6 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Reserved </td></tr>
 <tr><td> </td><td> if StreamType == 0x02: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubPathID </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubClipID </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
+<tr><td> 8 * 4 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Reserved </td></tr>
 <tr><td> </td><td> if StreamType == 0x03 || StreamType == 0x04: </td></tr>
 <tr><td> 8 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToSubPathID </td></tr>
 <tr><td> 16 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;RefToStreamPID </td></tr>
+<tr><td> 8 * 5 </td><td> &nbsp;&nbsp;&nbsp;&nbsp;Reserved </td></tr>
 </tbody>
 </table>
 
